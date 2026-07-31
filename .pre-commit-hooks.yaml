@@ -1,0 +1,13 @@
+- id: oxlint
+  name: Oxlint
+  entry: oxlint
+  language: node
+  types_or: []
+- id: oxfmt
+  name: Oxfmt
+  entry: oxfmt
+  language: node
+# - id: tsgolint
+#   name: tsgolint (standalone)
+#   entry: tsgolint
+#   language: node
